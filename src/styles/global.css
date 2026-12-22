@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+   margin: 0;
+   background: #080808;
+   color: #e5d1a0;
+   font-family: Georgia, serif;
+}
+
+.velore {
+  min-height: 100vh;
+   background: radial-gradient(ellipse at center, #211a0c, #080808 70%);
+}
+
+.navbar {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 6%;
+   border-bottom: 1px solid #49391d;
+   font-size: 12px;
+   letter-spacing: 2px;
+}
+
+.navbar h2 {
+   font-size: 25px;
+   letter-spacing: 5px;
+}
+
+.hero {
+   text-align: center;
+   padding: 100px 20px 40px;
+}
+
+.eyebrow {
+   letter-spacing: 5px;
+   font-size: 11px;
+   color: #b69a5b;
+}
+
+.hero h1 {
+   font-size: clamp(55px, 10vw, 110px);
+   line-height: 1;
+   letter-spacing: 5px;
+   font-weight: 400;
+}
+
+.subtitle {
+   color: #b7a77e;
+   letter-spacing: 2px;
+}
+
+.collections {
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 15px;
+   margin: 65px auto;
+}
+
+.collections div {
+   border: 1px solid #9b7938;
+   padding: 22px;
+   min-width: 160px;
+   letter-spacing: 2px;
+}
+
+.bottom-text {
+   letter-spacing: 6px;
+   font-size: 11px;
+   color: #a88b4c;
+}
+
+@media (max-width: 600px) {
+   .navbar {
+   gap: 10px;
+   padding: 15px 10px;
+   font-size: 9px;
+   }
+
+   .navbar h2 {
+     font-size: 17px;
+    letter-spacing: 2px;
+   }
+   .hero {
+   padding-top: 75px;
+   }
+}
